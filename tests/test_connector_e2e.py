@@ -13,6 +13,7 @@ Uji lokal tanpa box (server dijalankan sendiri):
 
 Token dibaca dari environment; nilainya tidak pernah ditulis ke file ini.
 """
+import asyncio, json, os, sys
 import httpx2
 from mcp import ClientSession
 from mcp.client.streamable_http import streamable_http_client

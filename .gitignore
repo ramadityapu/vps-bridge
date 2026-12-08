@@ -1,0 +1,17 @@
+# rahasia — jangan pernah masuk repo
+.env
+*.env
+!config.example.env
+config.env
+*.pem
+*.key
+logs/
+*.log
+/session/
+session.json
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/

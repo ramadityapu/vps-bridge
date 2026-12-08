@@ -1,0 +1,14 @@
+# Contoh blok Caddy untuk connector ini (TLS otomatis di port 443).
+# install.sh menambahkan blok yang sama ke /etc/caddy/Caddyfile dengan
+# <DOMAIN> diganti hostname box yang terdeteksi.
+#
+# <DOMAIN> {
+# 	encode zstd gzip
+# 	reverse_proxy 127.0.0.1:8765
+# 	log {
+# 		output file /var/log/caddy/vps-mcp.log
+# 	}
+# }
+
+# Kalau domainnya tidak dipublikasikan lewat DNS, pakai hostname gaya sslip.io:
+# 203-0-113-10.sslip.io { reverse_proxy 127.0.0.1:8765 }

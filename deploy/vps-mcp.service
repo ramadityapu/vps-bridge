@@ -1,0 +1,18 @@
+# Salinan referensi. install.sh menulis file lengkap yang sama ke
+# /etc/systemd/system/vps-mcp.service saat dijalankan di box.
+[Unit]
+Description=VPS MCP bridge (Streamable HTTP shell server untuk Today)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+EnvironmentFile=/opt/vps-mcp/config.env
+WorkingDirectory=/opt/vps-mcp
+ExecStart=/opt/vps-mcp/venv/bin/python /opt/vps-mcp/server.py
+Restart=always
+RestartSec=3
+KillMode=control-group
+
+[Install]
+WantedBy=multi-user.target
